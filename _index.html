@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>_index</title>
+    <link rel="stylesheet" href="css/stay.css">
+    <!--<span style="background-color: blue">Devdit</span>--> 
+    <style>
+    body{
+        text-align: center;
+    }   
+    table {
+        background-color: yellow;
+    }
+    span.title {
+        text-align: left;
+    }
+    </style>
+</head>
+<body>
+    <h2>แบบสอบถาม</h2>
+            <hr>
+            <form style="background-color: yellowgreen; width: 400px; margin: auto; padding: 20px; border-radius: 10px;">
+        <table>
+            <span class="title">ผู้ตอบแบบสอบถาม</span><br>
+        <span class="studentID">ชื่อ-นามสกุล:</span>
+                <input type="text" Name="studentID" placeholder="กรุณากรอกชื่อ-นามสกุล"><br>
+        <span class="name">รหัสนึกศึกษา</span>
+                <input type="text" Name="name" placeholder="กรุณากรอกรหัสนักศึกษา"><br>
+        <span class="sex">เพศ</span>
+                <input type="radio" Name="gender" value="male"> ชาย
+                <input type="radio" Name="gender" value="female"> หญิง<br>
+        <label class="faculty">สังกัดคณะ</label>
+            <select>
+                <option value="">วิทยาศาสตร์</option>
+                <option value="">วิทยาการคอมพิวเตอร์</option>
+                <option value="">ครุศาสตร์</option>
+                <option value="">บริหารธุรกิจเเละการจัดการ</option>
+                <option value="">มนุษยศาสตร์</option>
+                <option value="">เทคโนโลยีอุตสาหกรรม</option>
+                <option value="">เกษตรศาสตร์</option>
+                <option value="">บริหารธุรกิจเเละการจัดการ</option>
+            </select><br>
+        <span   class="color">แม่สีที่ชอบ</span><br>
+                <input type="checkbox" Name="color">สีเเดง
+                <input type="checkbox" Name="color">สีขาว
+                <input type="checkbox" Name="color">สีฟ้า
+                <input type="checkbox" Name="color">สีส้ม<br>
+                <input type="checkbox" Name="color">สีดำ
+                <input type="checkbox" Name="color">สีเขียว
+                <input type="checkbox" Name="color">สีเหลือง<br>
+        <span class="fruit">ผลไม้ที่ชอบ</span><br>
+                <input type="checkbox" Name="fruit">มะม่วง
+                <input type="checkbox" Name="fruit">สัปปะรด
+                <input type="checkbox" Name="fruit">เชอรี่
+                <input type="checkbox" Name="fruit">มังคุด<br>
+                <input type="checkbox" Name="fruit">ลิ้นจี่
+                <input type="checkbox" Name="fruit">ทุเรียน
+                <input type="checkbox" Name="fruit">กล้วย
+                <input type="checkbox" Name="fruit">ส้ม<br>
+        <span class="food">อาหารที่ชอบ</span><br>
+                <input type="checkbox" Name="food">ส้มตำ
+                <input type="checkbox" Name="food">ต้มยำ
+                <input type="checkbox" Name="food">ผัดไทย
+                <input type="checkbox" Name="food">ข้าวผัด
+                <input type="checkbox" Name="food">ขนมจีน<br>
+                <input type="checkbox" Name="food">ต้มเล้ง
+                <input type="checkbox" Name="food">ผัดกระเพรา
+                <input type="checkbox" Name="food">ข้าวมันไก่
+                <input type="checkbox" Name="food">ขนมจีน<br>
+                 <input type="submit" value="submit">
+        </table>
+    </form>
+           
+</body>
+</html>
